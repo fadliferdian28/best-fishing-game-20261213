@@ -1,8 +1,8 @@
 # Mosslight Pier — One Golden Day
 
-[![make.fun competition](https://make.fun/badge/best-fishing-game-20261213-1200.svg)](https://make.fun/c/best-fishing-game-20261213-1200)
-[![rank](https://make.fun/badge/fadliferdian28/best-fishing-game-20261213/rank.svg)](https://make.fun/c/best-fishing-game-20261213-1200)
-[![reward](https://make.fun/badge/fadliferdian28/best-fishing-game-20261213/reward.svg)](https://make.fun/c/best-fishing-game-20261213-1200)
+[![make.fun · best-fishing-game-20261213-1200](https://make.fun/badge/best-fishing-game-20261213-1200.svg)](https://make.fun/bounty/best-fishing-game-20261213-1200?utm_source=github&utm_medium=readme&utm_campaign=best-fishing-game-20261213-1200)
+[![rank](https://make.fun/badge/best-fishing-game-20261213-1200/fadliferdian28/best-fishing-game-20261213/rank.svg)](https://make.fun/bounty/best-fishing-game-20261213-1200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-fishing-game-20261213-1200)
+[![reward](https://make.fun/badge/best-fishing-game-20261213-1200/fadliferdian28/best-fishing-game-20261213/reward.svg)](https://make.fun/bounty/best-fishing-game-20261213-1200?utm_source=github&utm_medium=readme&utm_campaign=best-fishing-game-20261213-1200)
 
 A complete fishing game for the [make.fun](https://make.fun/c/best-fishing-game-20261213-1200)
 "best fishing game" bounty — $100 in USDC shared by the top 50.
