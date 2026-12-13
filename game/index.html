@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mosslight Pier — One Golden Day</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #0b2233; height: 100%; overflow: hidden; }
+  body { display: flex; align-items: center; justify-content: center; font-family: Georgia, 'Times New Roman', serif; }
+  #wrap { position: relative; width: min(100vw, calc(100vh * 16 / 9)); aspect-ratio: 16 / 9; }
+  canvas#sea { width: 100%; height: 100%; display: block; border-radius: 6px; box-shadow: 0 18px 60px rgba(0,0,0,.55); cursor: crosshair; }
+  #hint { position: absolute; left: 14px; bottom: 10px; color: rgba(255,244,214,.85); font-size: 13px; letter-spacing: .04em; text-shadow: 0 1px 3px rgba(0,0,0,.7); pointer-events: none; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="sea" width="1280" height="720"></canvas>
+  <div id="hint">Mouse aim &middot; hold SPACE / mouse to charge cast &middot; SPACE on the bite &middot; hold &amp; release to reel</div>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
